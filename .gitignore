@@ -1,0 +1,41 @@
+# ======================================================================
+# .gitignore
+# ======================================================================
+
+# --- Terraform ---
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# --- Your filled-in configuration (contains your account details) ---
+deployment/config.env
+
+# --- Build artifacts ---
+.build/
+*.zip
+
+# --- Python housekeeping ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- AWS credentials ---
+.aws/
+*.pem
+credentials

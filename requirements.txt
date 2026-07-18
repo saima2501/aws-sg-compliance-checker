@@ -1,0 +1,22 @@
+# ======================================================================
+#  Python dependencies
+# ======================================================================
+# WHAT: Packages needed to RUN THE TESTS locally on your laptop.
+# WHY : The AWS Lambda runtime already includes boto3, so you do NOT need
+#       to package anything for deployment. This file exists only so you
+#       can run the unit tests before deploying.
+#
+# INSTALL (ideally inside a virtual environment):
+#   python -m venv .venv
+#   source .venv/bin/activate      # Windows: .venv\Scripts\activate
+#   pip install -r requirements.txt
+#
+# THEN RUN TESTS:
+#   python -m pytest -v
+# ======================================================================
+
+# AWS SDK for Python — needed so the Lambda module imports during tests.
+boto3>=1.34.0
+
+# Test runner (optional; Python's built-in unittest also works).
+pytest>=8.0.0

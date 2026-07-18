@@ -1,0 +1,5 @@
+aws_region          = "ap-south-1"
+
+bucket_name         = "REPLACE-WITH-YOUR-UNIQUE-BUCKET-NAME"
+
+notification_email  = "your-email@example.com"

@@ -1,0 +1,39 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ReadSecurityGroupsOnly",
+      "Effect": "Allow",
+      "Action": [
+        "ec2:DescribeSecurityGroups"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "WriteComplianceReportsToS3",
+      "Effect": "Allow",
+      "Action": [
+        "s3:PutObject"
+      ],
+      "Resource": "REPLACE_WITH_S3_BUCKET_ARN/*"
+    },
+    {
+      "Sid": "PublishEmailViaSNS",
+      "Effect": "Allow",
+      "Action": [
+        "sns:Publish"
+      ],
+      "Resource": "REPLACE_WITH_SNS_TOPIC_ARN"
+    },
+    {
+      "Sid": "WriteOwnCloudWatchLogs",
+      "Effect": "Allow",
+      "Action": [
+        "logs:CreateLogGroup",
+        "logs:CreateLogStream",
+        "logs:PutLogEvents"
+      ],
+      "Resource": "REPLACE_WITH_LOG_GROUP_ARN"
+    }
+  ]
+}

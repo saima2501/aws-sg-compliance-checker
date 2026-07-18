@@ -1,0 +1,68 @@
+{
+  "report_metadata": {
+    "generated_at_utc": "2026-07-09T16:38:35.131064+00:00",
+    "aws_account_id": "111122223333",
+    "regions_scanned": [
+      "us-east-1",
+      "eu-west-1"
+    ],
+    "total_security_groups_scanned": 12,
+    "total_non_compliant_groups": 3,
+    "total_findings": 4,
+    "compliance_status": "NON_COMPLIANT"
+  },
+  "findings": [
+    {
+      "region": "us-east-1",
+      "security_group_id": "sg-0a1b2c3d4e5f",
+      "security_group_name": "web-server-sg",
+      "vpc_id": "vpc-0abc123",
+      "severity": "CRITICAL",
+      "protocol": "tcp",
+      "port_range": "22",
+      "service": "SSH",
+      "source_cidr": "0.0.0.0/0",
+      "issue": "SSH (port 22) is open to the entire internet via 0.0.0.0/0.",
+      "recommendation": "Restrict the inbound source to a specific trusted CIDR (e.g. your corporate VPN, bastion host, or office IP range) instead of allowing the entire internet."
+    },
+    {
+      "region": "us-east-1",
+      "security_group_id": "sg-0a1b2c3d4e5f",
+      "security_group_name": "web-server-sg",
+      "vpc_id": "vpc-0abc123",
+      "severity": "CRITICAL",
+      "protocol": "tcp",
+      "port_range": "3389",
+      "service": "RDP",
+      "source_cidr": "0.0.0.0/0",
+      "issue": "RDP (port 3389) is open to the entire internet via 0.0.0.0/0.",
+      "recommendation": "Restrict the inbound source to a specific trusted CIDR (e.g. your corporate VPN, bastion host, or office IP range) instead of allowing the entire internet."
+    },
+    {
+      "region": "us-east-1",
+      "security_group_id": "sg-1122334455ff",
+      "security_group_name": "database-sg",
+      "vpc_id": "vpc-0abc123",
+      "severity": "HIGH",
+      "protocol": "tcp",
+      "port_range": "3306",
+      "service": "MySQL/MariaDB",
+      "source_cidr": "0.0.0.0/0",
+      "issue": "MySQL/MariaDB (port 3306) is open to the entire internet via 0.0.0.0/0.",
+      "recommendation": "Restrict the inbound source to a specific trusted CIDR (e.g. your corporate VPN, bastion host, or office IP range) instead of allowing the entire internet."
+    },
+    {
+      "region": "eu-west-1",
+      "security_group_id": "sg-9988776655aa",
+      "security_group_name": "legacy-sg",
+      "vpc_id": "vpc-0def456",
+      "severity": "CRITICAL",
+      "protocol": "ALL",
+      "port_range": "ALL",
+      "service": "ALL TRAFFIC",
+      "source_cidr": "0.0.0.0/0",
+      "issue": "All ports and all protocols are open to the entire internet.",
+      "recommendation": "Restrict the inbound source to a specific trusted CIDR (e.g. your corporate VPN, bastion host, or office IP range) instead of allowing the entire internet."
+    }
+  ]
+}
