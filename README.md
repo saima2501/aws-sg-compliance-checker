@@ -700,8 +700,6 @@ This restores the AWS account to its original state.
 
 ## 15. Challenges / issues encountered during development
 
-These are real gotchas addressed in the code/scripts (useful for your write-up):
-
 1. **Migrating from manual deployment to Infrastructure as Code**
    Initially, the project was designed using manual AWS Console deployment. It was later migrated to Terraform, allowing the complete AWS infrastructure to be deployed automatically. This improved reproducibility, version control, and simplified future deployments.
 2. **Port ranges hiding sensitive ports.** A rule opening `0–65535` technically
